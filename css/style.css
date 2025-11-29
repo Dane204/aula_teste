@@ -1,0 +1,15 @@
+:root {
+   --roxo: rgb(195, 71, 226);
+   --fundo: rgb(236, 235, 213);
+}
+* {
+    margin: 0;
+    padding: 0;
+}
+
+h1 {
+    text-align: center;
+    color: var(--roxo);
+    background-color: var(--fundo) ;
+    margin: 10px 10px;
+}
